@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Weather Awareness</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="home.js" defer></script>
+</head>
+<body>
+    <h1 class="header">Campus Weather Awareness</h1>
+
+    <div class="navbar">
+        <a href="/">Home</a>
+        <span>-</span>
+        <a href="/about">About</a>
+        <span>-</span>
+        <a href="/weather">Weather</a>
+    </div>
+
+    <div class="hero-box">
+        <h2>Plan your campus day with better weather awareness</h2>
+        <p>
+            This app helps students quickly check current weather conditions,
+            wind speed, and short-term weather trends before walking to class,
+            attending events, or spending time outside.
+        </p>
+        <a href="/weather" class="main-button">Check Weather</a>
+    </div>
+
+    <div class="content-card">
+        <h2>Recent Weather Searches</h2>
+        <table id="recentSearchesTable">
+            <tr>
+                <th>City</th>
+                <th>Temperature</th>
+                <th>Wind Speed</th>
+            </tr>
+        </table>
+    </div>
+
+    <div class="content-card">
+        <h2>Temperature Snapshot</h2>
+        <canvas id="recentChart"></canvas>
+    </div>
+</body>
+</html>

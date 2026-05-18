@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather - Campus Weather Awareness</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="weather.js" defer></script>
+</head>
+<body>
+    <h1 class="header">Campus Weather Awareness</h1>
+
+    <div class="navbar">
+        <a href="/">Home</a>
+        <span>-</span>
+        <a href="/about">About</a>
+        <span>-</span>
+        <a href="/weather">Weather</a>
+    </div>
+
+    <div class="content-card">
+        <h2>Search Weather by Location</h2>
+
+        <label for="locationSelect">Choose a location:</label>
+        <select id="locationSelect">
+            <option value="College Park,38.9897,-76.9378">College Park</option>
+            <option value="Baltimore,39.2904,-76.6122">Baltimore</option>
+            <option value="Washington DC,38.9072,-77.0369">Washington DC</option>
+            <option value="New York,40.7128,-74.0060">New York</option>
+        </select>
+
+        <button onclick="lookupWeather()" class="main-button">Get Weather</button>
+    </div>
+
+    <div id="weatherResult" class="content-card weather-result">
+        <h2 id="cityName"></h2>
+        <p id="temperature"></p>
+        <p id="windSpeed"></p>
+        <p id="weatherCode"></p>
+        <p id="activitySuggestion"></p>
+    </div>
+
+    <div class="content-card">
+        <h2>Location Map</h2>
+        <div id="map"></div>
+    </div>
+
+    <div class="content-card">
+        <h2>Hourly Temperature Forecast</h2>
+        <canvas id="weatherChart"></canvas>
+    </div>
+</body>
+</html>
